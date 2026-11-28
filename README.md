@@ -15,7 +15,7 @@ mkdir -p ${new_version}/orig
 cd ${new_version}
 
 cd /usr/share/
-cp -r --parents X11/xkb/ ${srcdir}/ubuntu/${new_version}/orig/
+cp -r --parents xkeyboard-config-2/ ${srcdir}/ubuntu/${new_version}/orig/
 cd -
 cp -r orig new
 cd new
