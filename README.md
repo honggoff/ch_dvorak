@@ -2,6 +2,19 @@
 
 This repository contains patches to the xkb configurtion files that define the keyboard layouts available in the X server. They add a variant called 'dvorak' to the swiss german keyboard layout. This is my own adaptation of the german dvorak layout to the peculiarities of the standard swiss german layout.
 
+# Install for single user
+
+    cd ubuntu/single-user
+    mkdir -p ~/.config/xkb/symbols
+    cp ch_dvorak ~/.config/xkb/symbols
+    mkdir -p ~/.config/xkb/rules
+    cp evdev.xml ~/.config/xkb/rules
+
+## Test
+
+    xkbcli compile-keymap     --layout ch_dvorak     --test
+
+# Old approach
 
 ## Create a Patch for a new Ubuntu Version
 
